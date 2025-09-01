@@ -1,0 +1,72 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box ;
+}
+
+p{
+        color: rgb(95, 142, 134);
+        scrollbar-highlight-color: white;
+        background-size: auto;
+    font-size: 10px;
+    font-weight:10px;
+}
+
+html{
+         background-image: url(./Screenshot\ 2025-08-15\ 185626.png);
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+h2{
+    margin-left:200px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;
+}
+
+h3{
+    margin-left: 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+
+
+
+
+
+.Email_input{
+    margin-left: 225;
+}
+
+button:hover{
+    color: rgb(102, 105, 108);
+    transition: ease-in-out 1s;
+    background-color: rgba(56, 40, 40,0.5);
+    
+  
+    
+}
+
+button{
+position: relative;
+left:80px ;
+   padding-right:200px;
+    border-color: black;
+    background-color: black;
+    color: white;
+    font-size: 25px; ;
+    margin: 3x;
+    border-radius: 30px;
+    margin-left:50px ;
+    margin-right: 400px;
+    padding-left: 250px;
+}
+label{
+    padding-left:200 ;
+    font-size: larger;
+}
+
+h4{
+    padding-left:150;
+}
+
